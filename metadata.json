@@ -1,0 +1,8 @@
+{
+  "name": "ChromeBox — Cross-Version Chrome Sandbox",
+  "description": "Minimal Chrome-based browser testing sandbox with real-time streaming, Chrome version & OS emulation, device presets, and automated screenshot capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
